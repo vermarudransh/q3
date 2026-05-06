@@ -1,0 +1,12 @@
+{
+  "id": 1,
+  "name": "Spade",
+  "username": "SpadeRules",
+  "email": "spade@gmail.com",
+  "address": {
+    "street": "Mohan Nagar",
+    "suite": "Saviour park",
+    "city": "Ghaziabad",
+    "zipcode": "201007"
+  }
+}
